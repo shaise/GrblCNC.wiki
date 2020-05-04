@@ -16,7 +16,7 @@ But then came [this great guy](https://github.com/terjeio/grblHAL) who ported gr
 I decided to use the [BluePill](https://stm32duinoforum.com/forum/wiki_subdomain/index_title_Blue_Pill.html) - a very small but powerful controller board based on STM32F103 chip. (costs only $2!!)
 
 ### How do I use GrblCNC to run my CNC?
-There are 3 steps:
+There are 4 steps:
 1. Prepare the hardware
 2. Flash the firmware into the controller
 3. Configure the controller based on your CNC machine
