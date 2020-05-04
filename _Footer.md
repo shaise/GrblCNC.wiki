@@ -1,4 +1,4 @@
 ***
 <p align=right>
-![About GrblCNC](Media/AboutPicSmall.png)
+<img src="Media/AboutPicSmall.png" alt="About GrblCNC"/>
 </p>
