@@ -1,4 +1,7 @@
 ### Welcome to the GrblCNC wiki!
+```diff
+- This wiki is a work in progress, it is not finished yet  
+```
 
 I am a long time fan of LinuxCNC. I have a Chinese 3040 CNC machine, and LinuxCNC operated it well for many years.  
 However it has 2 notable drawbacks:  
