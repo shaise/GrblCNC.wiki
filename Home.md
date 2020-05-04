@@ -17,7 +17,7 @@ I decided to use the [BluePill](https://stm32duinoforum.com/forum/wiki_subdomain
 
 ### How do I use GrblCNC to run my CNC?
 There are 4 steps:
-1. Prepare the hardware
+1. [Prepare the hardware](https://github.com/shaise/GrblCNC/wiki/Hardware-Setup)
 2. Flash the firmware into the controller
 3. Configure the controller based on your CNC machine
 4. Load your GCodes and start making!
