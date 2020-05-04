@@ -6,7 +6,7 @@
 I am a long time fan of LinuxCNC. I have a Chinese 3040 CNC machine, and LinuxCNC operated it well for many years.  
 However it has 2 notable drawbacks:  
 1. It works only on Linux PCs.
-2. It requires a parallel port to drive the CNC.
+2. It requires a parallel port to drive the CNC.  
 Hence, If i wanted to operate the CNC with my laptop, I could not, since its a Windows machine, and there is no parallel port. There are USB-to-parallel port adapters in the market, but since USB ports, by design, are not real-time hardware, These adapters can not cope with the precise timings needed for CNC stepper motor driving.
 
 ### This is where GrblCNC comes in!
