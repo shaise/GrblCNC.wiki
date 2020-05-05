@@ -43,4 +43,18 @@ When the pins are straight enough, turn the board back and complete soldering al
 Turn the PCB arround and solder the connector, making sure it is all the way in. Again, better solder 1 pin, make sure the connector is fully in, adjust if needed, then solder all other pins.
 ![solder connector](Media/SolderConnector.JPG)
  
+### Soldering the switchboard
+This is where the adapter is customized to your CNC. From your CNC documentation find the function table of each pin on the parallel port input connector. for example:
+```
+X Step -> pin 2
+X Direction -> pin 3
+Y Step -> pin 4
+.
+.
+etc...
+```
+On the back of the PCB there are the switchboard pads in 2 columns - the function, and the input pins.
+![Switchboard pads](Media/ResistorPositions.JPG)
+
+ 
  
