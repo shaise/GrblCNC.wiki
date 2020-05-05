@@ -32,9 +32,15 @@ Make sure the pins are perpendicular to the board or it will not fit the PCB. A 
 ![pins soldered](Media/P1060250.JPG)
 When the pins are straight enough, turn the board back and complete soldering all other pins.
 
-2. Solder the controller to the PCB. Insert the controller board to the PCB taking care to insert it the right way. See the image for correct orientation, and also make sure the PCB is not upside down!:
+2. Solder the controller to the PCB. Insert the controller board to the PCB taking care to insert it the right way. See the image for correct orientation, and also make sure the PCB is not upside down:
+![Orientation](Media/BoardOrientation.JPG)
 
+3. Trim excess pins:
+![Trim pins](Media/CutPins.JPG)
 
-
+4. Insert the DB25 connector:
+![Insert connector](Media/PutConnector.JPG)
+Turn the PCB arround and solder the connector, making sure it is all the way in. Again, better solder 1 pin, make sure the connector is fully in, adjust if needed, then solder all other pins.
+![solder connector](Media/SolderConnector.JPG)
  
  
