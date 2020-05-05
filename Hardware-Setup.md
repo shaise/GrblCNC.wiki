@@ -25,4 +25,12 @@ you will need the following:
 
 ![Parts](Media/Parts.JPG)
 
+### Assembling
+1. Solder the pin header to the controller board. 
+![Solder pin header](Media/SolderHeader1.JPG)
+Make sure the pins are perpendicular to the board or it will not fit the PCB. A good way to do it is to solder only one of the pins, then hold the board in the air and straighten the pins while heating the soldered pin with the soldering iron.
+![pins soldered](Media/P1060250.JPG)
+When the pins are straight enough, turn the board back and complete all other pins.
+
+ 
  
