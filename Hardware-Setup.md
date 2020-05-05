@@ -66,9 +66,9 @@ You will need to solder the resistors as follows:
 ![switchboard resistors](Media/switchboard.JPG)
 
 Do the same for all the functions your CNC supports. Pins without functions leave empty. If some of the resistors cross over other resistors, use insulation to prevent shorts. you can solder the resistors on both sides of the PCB, this can help reducing clutter.
-If pins and function pads are in the same line, you can use 0603 smd resistors to connect them directly.
-
-Final result:
+If pins and function pads are in the same line, you can use 0603 smd resistors to connect them directly.  
+  
+Final result:  
 ![Final product](Media/FinalProduct.JPG)
 
 Assembly is finished, continue to firmware flashing.
