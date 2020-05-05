@@ -30,7 +30,11 @@ you will need the following:
 ![Solder pin header](Media/SolderHeader1.JPG)
 Make sure the pins are perpendicular to the board or it will not fit the PCB. A good way to do it is to solder only one of the pins, then hold the board in the air and straighten the pins while heating the soldered pin with the soldering iron.
 ![pins soldered](Media/P1060250.JPG)
-When the pins are straight enough, turn the board back and complete all other pins.
+When the pins are straight enough, turn the board back and complete soldering all other pins.
+
+2. Solder the controller to the PCB. Insert the controller board to the PCB taking care to insert it the right way. See the image for correct orientation, and also make sure the PCB is not upside down!:
+
+
 
  
  
