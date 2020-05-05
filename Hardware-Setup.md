@@ -56,5 +56,14 @@ etc...
 On the back of the PCB there are the switchboard pads in 2 columns - the function, and the input pins.
 ![Switchboard pads](Media/ResistorPositions.JPG)
 
+You now need to attach 47 Ohm resistors from each function pad to the corresponding parallel pin pad. For example, lets say the limit pins in your CNC function table are:
+```
+X Limit -> Pin 9
+Y Limit -> Pin 11
+Z Limit -> Pin 12
+```
+You will need to solder the resistors as follows:
+![switchboard resistors](Media/switchboard.JPG)
+
  
  
