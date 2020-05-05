@@ -8,3 +8,16 @@ Although this was design to be used on a generic Chinese CNC3040, It can be used
 For other DIY CNC machines, the controller board can be connected directly using wires.  
 ### Here are the pin connections
 ![Pin Diagram](Media/pindiag.png)
+
+## Hardware adapter assembly
+### Ordering the PCB
+1. Download the latest release from [here](https://github.com/shaise/GrblCNC/releases) and unzip to an empty folder.
+2. Inside the folder you will find the pcb production file: gerbers_cnc3040_2Layer.zip
+3. Upload the file to [SeeedStudion](https://www.seeedstudio.com/fusion_pcb.html) leave all parameters as default
+and make the order. You will get 10 pcbs for a ridiculously low price. Share the extra PCBs with friends!
+
+### Order all the parts
+you will need the following:
+1. [BluePill Controller board](https://www.aliexpress.com/item/4000018885169.html). Very important note: Many of these boards ordered in china comes with non original ST chips. They will work with firmware as is, but if you want to make changes to the firmware and debug it, the STMCubeIDE will not let you. This link used to send me genuine chips, but the last batch was not. If you want to play with the [firmware](https://github.com/shaise/grblHAL_CNC3040), make sure you find a genuine seller.
+2. [DB25 right angle female connector](https://www.aliexpress.com/item/32959410222.html)
+ 
