@@ -19,5 +19,8 @@ and make the order. You will get 10 pcbs for a ridiculously low price. Share the
 ### Order all the parts
 you will need the following:
 1. [BluePill Controller board](https://www.aliexpress.com/item/4000018885169.html). Very important note: Many of these boards ordered in china comes with non original ST chips. They will work with firmware as is, but if you want to make changes to the firmware and debug it, the STMCubeIDE will not let you. This link used to send me genuine chips, but the last batch was not. If you want to play with the [firmware](https://github.com/shaise/grblHAL_CNC3040), make sure you find a genuine seller.
-2. [DB25 right angle female connector](https://www.aliexpress.com/item/32959410222.html)
+2. [DB25 right angle female connector](https://www.aliexpress.com/item/32959410222.html) - Only one needed
+3. [1/8w 47R resistors](https://www.aliexpress.com/item/33007959640.html) - Quantity depending on your CNC configuration. 15 max.
+![Parts](Media/Parts.jpg)
+
  
