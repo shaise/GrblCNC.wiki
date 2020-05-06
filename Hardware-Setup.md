@@ -72,7 +72,7 @@ If pins and function pads are in the same line, you can use 0603 smd resistors t
 Final result:  
 ![Final product](Media/FinalProduct.JPG)
 
-Assembly is finished, continue to firmware flashing.
+Assembly is finished, continue to [firmware flashing](https://github.com/shaise/GrblCNC/wiki/Uploading-the-firmware).
 
  
  
