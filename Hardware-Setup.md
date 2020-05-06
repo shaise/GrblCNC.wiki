@@ -20,7 +20,8 @@ and make the order. You will get 10 pcbs for a ridiculously low price. Share the
 you will need the following:
 1. [BluePill Controller board](https://www.aliexpress.com/item/4000018885169.html). Very important note: Many of these boards ordered in china comes with non original ST chips. They will work with firmware as is, but if you want to make changes to the firmware and debug it, the STMCubeIDE will not let you. This link used to send me genuine chips, but the last batch was not. If you want to play with the [firmware](https://github.com/shaise/grblHAL_CNC3040), make sure you find a genuine seller.
 2. [DB25 right angle female connector](https://www.aliexpress.com/item/32959410222.html) - Only one needed
-3. [1/8w 47R resistors](https://www.aliexpress.com/item/33007959640.html) - Quantity depending on your CNC configuration. 15 max.  
+3. [1/8w 47R resistors](https://www.aliexpress.com/item/33007959640.html) - Quantity depending on your CNC configuration. 17 max.  
+4. [STLink Programmer](https://www.aliexpress.com/item/32792513237.html) - needed for flashing the controller
 
 
 ![Parts](Media/Parts.JPG)
@@ -55,6 +56,23 @@ etc...
 ```
 On the back of the PCB there are the switchboard pads in 2 columns - the function, and the input pins.
 ![Switchboard pads](Media/ResistorPositions.JPG)
+
+You now need to attach 47 Ohm resistors from each function pad to the corresponding parallel pin pad. For example, lets say the limit pins in your CNC function table are:
+```
+X Limit -> Pin 9
+Y Limit -> Pin 11
+Z Limit -> Pin 12
+```
+You will need to solder the resistors as follows:
+![switchboard resistors](Media/switchboard.JPG)
+
+Do the same for all the functions your CNC supports. Pins without functions leave empty. If some of the resistors cross over other resistors, use insulation to prevent shorts. you can solder the resistors on both sides of the PCB, this can help reducing clutter.
+If pins and function pads are in the same line, you can use 0603 smd resistors to connect them directly.  
+  
+Final result:  
+![Final product](Media/FinalProduct.JPG)
+
+Assembly is finished, continue to firmware flashing.
 
  
  
