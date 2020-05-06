@@ -16,5 +16,12 @@ Plug the programmer to a USB connection in your PC and wait for the system to re
 3. From the menu, select Target -> Connect. This should connect to the controller. If there are issues, try pressing the reset button on the controller immediately before pressing Connect. It should look something like this:
 ![STU Connected](Media/stu_connect.JPG) 
 4. From the menu, select Target -> Program & Verify. This will pop the following window:  
-![STU Program](Media/stu_program.JPG)
+![STU Program](Media/stu_program.JPG)  
+5. Press Start and wait for programming to complete. The small window will be closed and you should see a verification message at the bottom:  
+![STU OK](Media/stu_progok.JPG)  
+  
+That's it!  
+Continue to System Configuration section
+
+
 
