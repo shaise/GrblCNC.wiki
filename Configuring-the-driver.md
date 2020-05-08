@@ -24,5 +24,17 @@ Now you need to adapt the settings to your specific CNC machine. The settings di
 ### General settings  
 (See the image above)  
 * Status report options: This defines the realtime data sent from the driver. Leave all checked, aside from `Absolute position` and `Alarm sub-state` - this important for correct interface of the software and the driver.
+* Arc tolerance: Defines the accuracy of curved motions.
+* Report in inches: Not supported yet.
+* Soft/Hard limits enable: Checking these options will halt operation if any motion exceeds the soft/hard limits. (Soft limits are based on boundary settings, Hard limits are based on limit switches)
+* Machine mode: Only Normal supported now.
+Leave other settings as default.
+
+### Hardware timings
+![Timings](GCS_Timings.png)
+* Fill all fields based on your CNC capabilities (longer interval imposes slower max stepper speed), If unknown, leave these settings as default, and change them only of your CNC misperforms.
+
+### Polarity / Direction inverts
+
 
 
