@@ -35,6 +35,7 @@ Leave other settings as default.
 * Fill all fields based on your CNC capabilities (longer interval imposes slower max stepper speed), If unknown, leave these settings as default, and change them only of your CNC misperforms.
 
 ### Polarity / Direction inverts
+![Polarity settings](Media/GCS_Polarity.png)
 These are important and very specific to different CNC machines. For each signal, one system might react when the signal is high, others when signal is low. Same for directions, one system might go right when signal is high, others might go left.
 * Fill all values based on the CNC manual or your best knowledge. If any of the settings are unknown, you might need to use trial and error
 * For polarity/inverts of axis related signals, click on the appropriate axis to toggle. Black background means `Inverted` state.
@@ -43,8 +44,8 @@ These are important and very specific to different CNC machines. For each signal
 * Coolant/spindle inverts - determine if the coolant/spindle are on using high or low signal.  
 
 ### Homing
+![Homing](Media/GCS_Homing.png)  
 Determine how homing will work on this machine.  
-![Homing](Media/GCS_Homing.png)
 
 * Homing cycle: 
   * Initial lock: If set, will set the system to alarm mode of not homed.
