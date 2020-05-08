@@ -31,7 +31,7 @@ Now you need to adapt the settings to your specific CNC machine. The settings di
 Leave other settings as default.
 
 ### Hardware timings
-![Timings](GCS_Timings.png)
+![Timings](Media/GCS_Timings.png)
 * Fill all fields based on your CNC capabilities (longer interval imposes slower max stepper speed), If unknown, leave these settings as default, and change them only of your CNC misperforms.
 
 ### Polarity / Direction inverts
