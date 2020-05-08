@@ -9,7 +9,7 @@ This is what should be seen:
 ![Main Screen](Media/GC_Main.jpg)  
 
 ### Configuring grbl
-To begin configuration press the <img src="Media/Media/GCB_GrConf.png" height="30"> button. This will pop the following window. The settings shown are the default settings on the driver.  
+To begin configuration press the <img src="Media/CB_GrConf.png" height="30"> button. This will pop the following window. The settings shown are the default settings on the driver.  
 ![config general](Media/GCS_General.png)  
 For correct operation of the software with the driver, it is best to start with the following initial configuration: 
 * Download the [InitialConfig](Media/grblconf_initial.txt) (right click on the link -> save as...)
@@ -35,6 +35,14 @@ Leave other settings as default.
 * Fill all fields based on your CNC capabilities (longer interval imposes slower max stepper speed), If unknown, leave these settings as default, and change them only of your CNC misperforms.
 
 ### Polarity / Direction inverts
+These are important and very specific to different CNC machines. For each signal, one system might react when the signal is high, others when signal is low. Same for directions, one system might go right when signal is high, others might go left.
+* Fill all values based on the CNC manual or your best knowledge. If any of the settings are unknown, you might need to use trial and error
+* For polarity/inverts of axis related signals, click on the appropriate axis to toggle. Black background means `Inverted` state.
+* Step direction inverts: Sets the interpretation of the direction signals. If a certain axis goes the wrong way from expected, invert it here.
+* Control inverts: All control input pins such as door switch feed hold button etc. When idle they all should be off as viewed by the alarm indicator in the main screen: <img src="Media/GC_AlarmInd.png.png" height="30">. If not, invert the appropriate input here.
+* Coolant/spindle inverts - determine if the coolant/spindle are on using high or low signal.
+
+
 
 
 
