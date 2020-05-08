@@ -9,7 +9,7 @@ This is what should be seen:
 ![Main Screen](Media/GC_Main.jpg)  
 
 ### Configuring grbl
-To begin configuration press the <img src="Media/CB_GrConf.png" height="30"> button. This will pop the following window. The settings shown are the default settings on the driver.  
+To begin configuration press the <img src="Media/GCB_GrConf.png" height="30"> button. This will pop the following window. The settings shown are the default settings on the driver.  
 ![config general](Media/GCS_General.png)  
 For correct operation of the software with the driver, it is best to start with the following initial configuration: 
 * Download the [InitialConfig](Media/grblconf_initial.txt) (right click on the link -> save as...)
@@ -40,7 +40,22 @@ These are important and very specific to different CNC machines. For each signal
 * For polarity/inverts of axis related signals, click on the appropriate axis to toggle. Black background means `Inverted` state.
 * Step direction inverts: Sets the interpretation of the direction signals. If a certain axis goes the wrong way from expected, invert it here.
 * Control inverts: All control input pins such as door switch feed hold button etc. When idle they all should be off as viewed by the alarm indicator in the main screen: <img src="Media/GC_AlarmInd.png" height="30">. If not, invert the appropriate input here.
-* Coolant/spindle inverts - determine if the coolant/spindle are on using high or low signal.
+* Coolant/spindle inverts - determine if the coolant/spindle are on using high or low signal.  
+
+### Homing
+Determine how homing will work on this machine.  
+![Homing](Media/GCS_Homing.png)
+
+* Homing cycle: 
+** Initial lock: If set, will set the system to alarm mode of not homed.
+** Dual limit switches: Set if there are limit switches on both directions of each axis.
+** All other options leave set (default) for maximum homing capabilities.
+* Seek/Locate feed rates: determine the speed of initial Seeking of the home switches and the fine tuning speed (second stage)
+* Homing switch pull-off distance: After the limit switch is detected, the axis will pull back until the switch is off. Set the minimum distance it takes for the switch to turn back off. 
+* Homing locate cycles and Homing cycle 1,2... : These determine how the automatic homing will be performed. Automatic homing can be done on all axes together, one after one, or any combination. For example if you want to first home X and Y axes, and only after they finish, home the Z axis, tick X and Y in Homing cycle 1, Tick Z in Homing cycle 2, and set Homing locate cycles to 2. Any axis not used in these settings, are considered an axis without limit switches and can be homed manually.
+* Parking: Not implemented yet.
+
+
 
 
 
