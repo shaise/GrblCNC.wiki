@@ -4,16 +4,25 @@ As said, the driver is based on grblHal firmware, as the original grbl is rather
 Connect the driver to the PC using a standard USB to USB micro cable. The driver need not be connected to the CNC machine at this stage. Let Windows recognize the device, if all is good, it will appear at the device driver as a new COM port device.
 
 ### Running the software
-It time to lunch the software. Make sure you downloaded and extracted the [latest release of grblCNC](https://github.com/shaise/GrblCNC/releases). From the release folder run GrblCNC.exe. After the program is lunched, it will search for the grbl Driver, once found, the <img src="Media/GCB_Grbl.png" height="30">grbl</> icon will become green, denoting a successful connection is made.  
+It time to lunch the software. Make sure you downloaded and extracted the [latest release of grblCNC](https://github.com/shaise/GrblCNC/releases). From the release folder run GrblCNC.exe. After the program is lunched, it will search for the grbl Driver, once found, the <img src="Media/GCB_Grbl.png" height="30"> icon will become green, denoting a successful connection is made.  
 This is what should be seen:  
 ![Main Screen](Media/GC_Main.jpg)  
 
 ### Configuring grbl
-To begin configuration press the ![Config](Media/GCB_GrConf.png). This will pop the following window. The settings shown are the default settings on the driver.  
+To begin configuration press the <img src="Media/Media/GCB_GrConf.png" height="30"> button. This will pop the following window. The settings shown are the default settings on the driver.  
 ![config general](Media/GCS_General.png)  
-If you own a Chinese generic CNC3040 machine, it is best to start with the following initial configuration: 
+For correct operation of the software with the driver, it is best to start with the following initial configuration: 
 * Download the [InitialConfig](Media/grblconf_initial.txt) (right click on the link -> save as...)
 * In the configuration dialog click on `Load` button.
 * Select the `grblconf_initial.txt` configuration file and open it.
 * Changes from the default configuration will be marked yellow.
 * Click `Program!` button to upload the new configuration to the driver.  
+
+## Fine tuning the configuration
+Now you need to adapt the settings to your specific CNC machine. The settings dialog is divided to categories that can be selected from the left. Following is an explanation of the important settings: 
+  
+### General settings  
+(See the image above)  
+* Status report options: This defines the realtime data sent from the driver. Leave all checked, aside from `Absolute position` and `Alarm sub-state` - this important for correct interface of the software and the driver.
+
+
