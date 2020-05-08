@@ -39,7 +39,7 @@ These are important and very specific to different CNC machines. For each signal
 * Fill all values based on the CNC manual or your best knowledge. If any of the settings are unknown, you might need to use trial and error
 * For polarity/inverts of axis related signals, click on the appropriate axis to toggle. Black background means `Inverted` state.
 * Step direction inverts: Sets the interpretation of the direction signals. If a certain axis goes the wrong way from expected, invert it here.
-* Control inverts: All control input pins such as door switch feed hold button etc. When idle they all should be off as viewed by the alarm indicator in the main screen: <img src="Media/GC_AlarmInd.png.png" height="30">. If not, invert the appropriate input here.
+* Control inverts: All control input pins such as door switch feed hold button etc. When idle they all should be off as viewed by the alarm indicator in the main screen: <img src="Media/GC_AlarmInd.png" height="30">. If not, invert the appropriate input here.
 * Coolant/spindle inverts - determine if the coolant/spindle are on using high or low signal.
 
 
