@@ -55,6 +55,28 @@ Determine how homing will work on this machine.
 * Homing locate cycles and Homing cycle 1,2... : These determine how the automatic homing will be performed. Automatic homing can be done on all axes together, one after one, or any combination. For example if you want to first home X and Y axes, and only after they finish, home the Z axis, tick X and Y in Homing cycle 1, Tick Z in Homing cycle 2, and set Homing locate cycles to 2. Any axis not used in these settings, are considered an axis without limit switches and can be homed manually.
 * Parking: Not implemented yet.
 
+### Spindle settings  
+![spindle settings](GCS_Spindle.png)  
+
+* Fill settings based on spindle specification.  
+
+### Jog Settings
+![Jog settings](GCS_Jog.png)  
+
+* Jog soft limited: If checked, axis jogging will be limited to the set boundaries of this axis.
+
+### Axis settings
+![Axis settings](GCS_Axis.png)
+
+Configure for each individual axis:
+* Steps/mm: How many pulses moves the axis exactly 1mm.  (number of pulses per stepper revolution - usually 200) * (number of micro steps defined) / (Leadscrew pitch in mm)
+* Max rate / acceleration: Machine specific
+* Max travel: defines the soft limits of this axis. If the CNC is homed correctly, this number can be used to avoid moving the axis out of limit
+
+### Congratulations!
+Setup is complete, Load your GCode and start CNC-ing...
+ 
+
 
 
 
