@@ -56,17 +56,17 @@ Determine how homing will work on this machine.
 * Parking: Not implemented yet.
 
 ### Spindle settings  
-![spindle settings](GCS_Spindle.png)  
+![spindle settings](Media/GCS_Spindle.png)  
 
 * Fill settings based on spindle specification.  
 
 ### Jog Settings
-![Jog settings](GCS_Jog.png)  
+![Jog settings](Media/GCS_Jog.png)  
 
 * Jog soft limited: If checked, axis jogging will be limited to the set boundaries of this axis.
 
 ### Axis settings
-![Axis settings](GCS_Axis.png)
+![Axis settings](Media/GCS_Axis.png)
 
 Configure for each individual axis:
 * Steps/mm: How many pulses moves the axis exactly 1mm.  (number of pulses per stepper revolution - usually 200) * (number of micro steps defined) / (Leadscrew pitch in mm)
