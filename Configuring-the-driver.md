@@ -47,9 +47,9 @@ Determine how homing will work on this machine.
 ![Homing](Media/GCS_Homing.png)
 
 * Homing cycle: 
-** Initial lock: If set, will set the system to alarm mode of not homed.
-** Dual limit switches: Set if there are limit switches on both directions of each axis.
-** All other options leave set (default) for maximum homing capabilities.
+ * Initial lock: If set, will set the system to alarm mode of not homed.
+ * Dual limit switches: Set if there are limit switches on both directions of each axis.
+ * All other options leave set (default) for maximum homing capabilities.
 * Seek/Locate feed rates: determine the speed of initial Seeking of the home switches and the fine tuning speed (second stage)
 * Homing switch pull-off distance: After the limit switch is detected, the axis will pull back until the switch is off. Set the minimum distance it takes for the switch to turn back off. 
 * Homing locate cycles and Homing cycle 1,2... : These determine how the automatic homing will be performed. Automatic homing can be done on all axes together, one after one, or any combination. For example if you want to first home X and Y axes, and only after they finish, home the Z axis, tick X and Y in Homing cycle 1, Tick Z in Homing cycle 2, and set Homing locate cycles to 2. Any axis not used in these settings, are considered an axis without limit switches and can be homed manually.
