@@ -20,7 +20,7 @@ I decided to use the [BluePill](https://stm32duinoforum.com/forum/wiki_subdomain
 There are 4 steps:
 1. [Prepare the hardware](https://github.com/shaise/GrblCNC/wiki/Hardware-Setup)
 2. [Flash the firmware into the controller](https://github.com/shaise/GrblCNC/wiki/Uploading-the-firmware)
-3. Configure the controller based on your CNC machine
+3. [Configure the controller based on your CNC machine](https://github.com/shaise/GrblCNC/wiki/Configuring-the-driver)
 4. Load your GCodes and start making!
 
   
