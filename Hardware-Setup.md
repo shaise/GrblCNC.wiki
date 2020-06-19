@@ -15,6 +15,7 @@ For other DIY CNC machines, the controller board can be connected directly using
 2. Inside the folder you will find the pcb production file: gerbers_cnc3040_2Layer.zip
 3. Upload the file to [SeeedStudion](https://www.seeedstudio.com/fusion_pcb.html) leave all parameters as default
 and make the order. You will get 10 pcbs for a ridiculously low price. Share the extra PCBs with friends!
+* Another option (might be a better choice for US residents) is to order it directly from [OSHPark](https://oshpark.com/shared_projects/yxZT9TFh), no need to upload anything...
 
 ### Order all the parts
 you will need the following:
